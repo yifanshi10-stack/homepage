@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ServerPulse status</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:960px;margin:auto;padding:32px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:18px}
+.card.up{border-top:4px solid #22c55e}.card.down{border-top:4px solid #ef4444}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.row span{font-weight:700}.address{color:#93c5fd;word-break:break-all}.meta{color:#94a3b8;font-size:14px}
+table{width:100%;border-collapse:collapse;background:#1e293b;border-radius:12px;overflow:hidden}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #334155;font-size:14px}
+</style>
+</head>
+<body><main>
+<h1>ServerPulse</h1>
+<p>1 up · 1 down · 2 total</p>
+<div class="grid">
+            <article class="card up">
+              <div class="row"><h2>Local demo web</h2><span>UP</span></div>
+              <p class="address">https://example.com</p>
+              <p>HTTP 200</p>
+              <p class="meta">Latency: 785.0 ms · 2026-12-23T22:51:22+00:00</p>
+            </article>
+            
+            <article class="card down">
+              <div class="row"><h2>Closed demo port</h2><span>DOWN</span></div>
+              <p class="address">127.0.0.1:1</p>
+              <p>[Errno 111] Connection refused</p>
+              <p class="meta">Latency: — · 2026-12-23T22:51:22+00:00</p>
+            </article>
+            </div>
+
+        <section>
+          <h2>Recent checks</h2>
+          <table><thead><tr><th>Time (UTC)</th><th>Target</th><th>Status</th><th>Detail</th></tr></thead>
+          <tbody><tr><td>2026-12-23T22:51:22+00:00</td><td>Closed demo port</td><td>DOWN</td><td>[Errno 111] Connection refused</td></tr><tr><td>2026-12-23T22:51:22+00:00</td><td>Local demo web</td><td>UP</td><td>HTTP 200</td></tr></tbody></table>
+        </section>
+        
+</main></body></html>
